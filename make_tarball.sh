@@ -170,8 +170,6 @@ install_packages() {
             return 1
         }
 
-        msg_info "Installing ${archive##*/}..."
-
         pkgadd "$archive" \
             --root="$ROOTFS" \
             --no-backup
