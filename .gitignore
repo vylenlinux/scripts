@@ -1,6 +1,7 @@
 /archive-builders
+/__pycache__
 /config
-/validate_ports.sh
-/keywords.txt
+/validate_ports.py
+/keywords.py
 /check-sources.sh
 /generate_packages.json.sh
