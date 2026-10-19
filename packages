@@ -12,8 +12,8 @@ ca-certificates
 coreutils
 curl
 dash
-diffutils
 dhcpcd
+diffutils
 e2fsprogs
 elfutils
 emerald
@@ -26,6 +26,7 @@ gawk
 gcc
 gdbm
 gettext
+git
 glibc
 glibc-32
 gperf
