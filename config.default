@@ -1,0 +1,6 @@
+# config files for scripts
+# save your changes into 'config' file
+
+#PKG_DIR="$PORTS_DIR/packages"
+#ROOTFS="$PORTS_DIR/rootfs"
+#TARBALL_IMG="$PORTS_DIR/vylen-rootfs-x86_64_$(date +"%Y%m%d").tar.xz"

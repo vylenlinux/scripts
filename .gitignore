@@ -1,0 +1,6 @@
+/archive-builders
+/config
+/validate_ports.sh
+/keywords.txt
+/check-sources.sh
+/generate_packages.json.sh
