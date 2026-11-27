@@ -113,7 +113,7 @@ def source_entries(source: str, repo: str, package_name: str) -> list[dict[str, 
             continue
 
         #url: str = f"https://gitlab.com/vylen/ports/{repo}/-/blob/main/{package_name}/{item}"
-        url: str = f"https://codeberg.org/vylen/{repo}/raw/branch/main/{package_name}/{item}"
+        url: str = f"https://git.disroot.org/vylen/{repo}/raw/branch/main/{package_name}/{item}"
 
         entries.append({
             "type": "own",
