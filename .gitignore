@@ -4,4 +4,4 @@
 /validate_ports.py
 /keywords.py
 /check-sources.sh
-/missing-ports.py
+/missing-ports-*.py
