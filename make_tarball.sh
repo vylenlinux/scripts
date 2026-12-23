@@ -215,6 +215,7 @@ compress_rootfs() {
             --exclude='var/cache/emerald/repos/*' \
             --exclude='var/cache/emerald/sources/*' \
             --exclude='var/cache/emerald/work/*' \
+            --exclude='var/cache/emerald/cache/*' \
             --exclude='etc/*.epkgnew' \
             --exclude='tmp/*' \
             --exclude='root/*' \
